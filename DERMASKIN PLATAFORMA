@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dermoskin - Arma tu pack</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Dermoskin</h1>
+    <p>Arma tu pack de procedimientos estéticos y dermatológicos</p>
+  </header>
+
+  <main>
+    <section id="paquetes">
+      <h2>Paquete 1</h2>
+      <div class="producto">
+        <span class="nombre">Limpieza facial profunda</span>
+        <span class="precio">S/. 70</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="1" data-id="limpieza">-</button>
+          <span class="cantidad" id="cantidad-limpieza-1">0</span>
+          <button class="btn-mas" data-paquete="1" data-id="limpieza">+</button>
+        </div>
+      </div>
+      <div class="producto">
+        <span class="nombre">Acné, secuelas y manchas</span>
+        <span class="precio">S/. 80</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="1" data-id="acne">-</button>
+          <span class="cantidad" id="cantidad-acne-1">0</span>
+          <button class="btn-mas" data-paquete="1" data-id="acne">+</button>
+        </div>
+      </div>
+      <div class="producto">
+        <span class="nombre">Toxina botulínica y ácido hialurónico</span>
+        <span class="precio">S/. 150</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="1" data-id="toxina">-</button>
+          <span class="cantidad" id="cantidad-toxina-1">0</span>
+          <button class="btn-mas" data-paquete="1" data-id="toxina">+</button>
+        </div>
+      </div>
+      <p class="subtotal" id="subtotal-1">Subtotal: S/. 0.00</p>
+    </section>
+
+    <section id="paquetes" class="paquete-2">
+      <h2>Paquete 2</h2>
+      <div class="producto">
+        <span class="nombre">Plasma rico en plaquetas (3 sesiones)</span>
+        <span class="precio">S/. 300</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="2" data-id="plasma">-</button>
+          <span class="cantidad" id="cantidad-plasma-2">0</span>
+          <button class="btn-mas" data-paquete="2" data-id="plasma">+</button>
+        </div>
+      </div>
+      <div class="producto">
+        <span class="nombre">Depilación láser</span>
+        <span class="precio">S/. 150</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="2" data-id="depilacion">-</button>
+          <span class="cantidad" id="cantidad-depilacion-2">0</span>
+          <button class="btn-mas" data-paquete="2" data-id="depilacion">+</button>
+        </div>
+      </div>
+      <div class="producto">
+        <span class="nombre">Peeling facial</span>
+        <span class="precio">S/. 120</span>
+        <div class="contador">
+          <button class="btn-menos" data-paquete="2" data-id="peeling">-</button>
+          <span class="cantidad" id="cantidad-peeling-2">0</span>
+          <button class="btn-mas" data-paquete="2" data-id="peeling">+</button>
+        </div>
+      </div>
+      <p class="subtotal" id="subtotal-2">Subtotal: S/. 0.00</p>
+    </section>
+
+    <section id="total-container">
+      <h2>Total y Descuento</h2>
+      <p>Subtotal combinado: S/. <span id="subtotal-combinado">0.00</span></p>
+      <p>Descuento aplicado: <span id="descuento">0</span>%</p>
+      <p>Total a pagar: S/. <span id="total">0.00</span></p>
+      <button id="pedido-ws">Pedir por WhatsApp</button>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; Dermoskin - Cuidado y belleza para ti</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
